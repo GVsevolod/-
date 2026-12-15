@@ -1,0 +1,15 @@
+import random
+
+secret = random.randint(1, 100)
+attempt = 0 # счетчик попыток
+while True:
+    guess = int(input('Введите число: '))
+    attempt += 1
+    if guess < secret:
+        print('Загаданное число больше')
+    elif guess > secret:
+        print('Загаданное число меньше')
+    else:
+        print(f'Вы угадали число {secret}')
+        print(f'Количество попыток: {attempt}')
+        break
